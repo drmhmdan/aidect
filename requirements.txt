@@ -1,0 +1,10 @@
+pyaudio
+faster-whisper
+torch
+torchaudio
+google-generativeai
+numpy
+silero
+cffi
+soundfile
+onnxruntime
